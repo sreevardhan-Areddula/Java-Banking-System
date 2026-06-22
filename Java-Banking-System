@@ -1,0 +1,25 @@
+# IntelliJ
+.idea/
+*.iml
+
+# Eclipse
+.settings/
+.project
+.classpath
+
+# VS Code
+.vscode/
+
+# Compiled files
+*.class
+
+# Logs
+*.log
+
+# Build folders
+target/
+out/
+bin/
+
+# MySQL Connector Jar
+mysql-connector-*.jar
